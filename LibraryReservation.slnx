@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Documentation/">
+    <File Path="RTM.md" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Book.cs" />
+    <File Path="Member.cs" />
+    <File Path="ReservationResult.cs" />
+    <File Path="ReservationService.cs" />
+  </Folder>
+  <Project Path="LibraryReservation.Tests/LibraryReservation.Tests.csproj" />
+  <Project Path="LibraryReservation/LibraryReservation.csproj" />
+</Solution>

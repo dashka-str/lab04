@@ -1,0 +1,11 @@
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\bin\Debug\net8.0\LibraryReservation.deps.json
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\bin\Debug\net8.0\LibraryReservation.dll
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\bin\Debug\net8.0\LibraryReservation.pdb
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.AssemblyInfoInputs.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.AssemblyInfo.cs
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.csproj.CoreCompileInputs.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.dll
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\refint\LibraryReservation.dll
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\LibraryReservation.pdb
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation\obj\Debug\net8.0\ref\LibraryReservation.dll

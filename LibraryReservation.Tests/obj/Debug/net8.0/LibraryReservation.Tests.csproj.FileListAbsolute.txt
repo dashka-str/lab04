@@ -1,0 +1,9 @@
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\bin\Debug\net8.0\.msCoverageExtensionSourceRootsMapping_LibraryReservation.Tests
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_LibraryReservation.Tests
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.csproj.AssemblyReference.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.gentestingplatformentrypointinputcache.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.genautoregisteredextensionsinputcache.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.AssemblyInfoInputs.cache
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.AssemblyInfo.cs
+C:\Users\zkc9669\source\repos\LibraryReservation\LibraryReservation.Tests\obj\Debug\net8.0\LibraryReservation.Tests.csproj.CoreCompileInputs.cache
